@@ -17,7 +17,7 @@
       "source": {
         "source": "url",
         "url": "https://github.com/kibeen/seekflow.git",
-        "sha": "a0c096490e0754d8b5c7c5e840b1f7d80e653c9e"
+        "sha": "0efc108af30f89b520a89708dc47215028830024"
       },
       "description": "설계 전 선행 조사(대표 시스템의 설계와 관련 논문, 비교 평가)와 구현 PR 을 draft 리뷰부터 머지까지 끌고 가는 절차 (prior-art-research, pr-review-loop, pr-merge-loop, pr-reviewer). 원본: kibeen/seekflow, 예전 이름 pr-loop",
       "homepage": "https://github.com/kibeen/seekflow"
